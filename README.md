@@ -20,10 +20,9 @@ I am a **Product Design Engineer** who builds complete, high-reliability softwar
 
 ### 🛠️ Core Engineering Stack
 
-- **Mobile & Frontend:** Compose Multiplatform, Kotlin, React, TypeScript, Tailwind CSS, shadcn/ui, Reanimated, FlashList, TanStack Query, Zustand
-- **Backend & Data:** Node.js, Supabase, PostgreSQL (RLS, keyset pagination, indexing), Redis, BullMQ, REST / BFF
-- **Systems & AI:** pgvector, RAG pipelines, Paystack / Webhooks, Canvas API, Vitest, k6 Load Testing
-
+- **Mobile & Frontend:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, React Native + Expo (Expo Router, FlashList), Capacitor (Android), Kotlin + Compose Multiplatform
+- **Backend & Data:** Supabase (Postgres, Edge Functions), PostgreSQL (RLS, keyset pagination, indexing), Node.js + Express, Redis, BullMQ, Cloudflare Workers + R2, Zod
+- **Payments, AI & Testing:** Paystack (signed webhooks, idempotency), multi-model LLM routing (DeepSeek, OpenAI, Anthropic), AssemblyAI, Deepgram, FSRS, Vitest, k6 load testing
 ---
 
 *Available for remote Product Engineering and Design Engineering roles.*
