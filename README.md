@@ -20,7 +20,7 @@ I am a **Product Design Engineer** who builds complete, high-reliability softwar
 
 ### 🛠️ Core Engineering Stack
 
-- **Mobile & Frontend:** React Native, Expo, React, TypeScript, Tailwind CSS, shadcn/ui, Reanimated, FlashList, TanStack Query, Zustand
+- **Mobile & Frontend:** Compose Multiplatform, Kotlin, React, TypeScript, Tailwind CSS, shadcn/ui, Reanimated, FlashList, TanStack Query, Zustand
 - **Backend & Data:** Node.js, Supabase, PostgreSQL (RLS, keyset pagination, indexing), Redis, BullMQ, REST / BFF
 - **Systems & AI:** pgvector, RAG pipelines, Paystack / Webhooks, Canvas API, Vitest, k6 Load Testing
 
